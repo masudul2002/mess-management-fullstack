@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>User Dashboard</title><link rel="stylesheet" href="/assets/css/styles.css"></head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <h1>User Dashboard</h1>
+      <a href="/" class="btn secondary">Home</a>
+    </header>
+    <div class="row">
+      <aside class="menu card sidebar">
+        <h3>User</h3>
+        <nav style="margin-top:12px">
+          <a href="#mymeals" class="btn small">My Meals</a><br/><br/>
+          <a href="#mydeposits" class="btn small">My Deposits</a><br/><br/>
+        </nav>
+      </aside>
+      <main class="main">
+        <section id="mymeals" class="card"><h2>My Meals</h2><div id="myMealsArea"></div></section>
+        <section id="mydeposits" class="card" style="margin-top:12px">
+          <h2>My Deposits</h2><div id="myDepositsArea"></div>
+          <div class="form-row" style="margin-top:8px">
+            <select id="login_user" class="input"></select>
+            <input id="newDeposit" class="input" placeholder="Amount" type="number">
+            <button id="userAddDep" class="btn">Deposit</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

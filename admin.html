@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mess Admin</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <h1>Admin Panel</h1>
+      <a href="/" class="btn secondary">Home</a>
+    </header>
+    <div class="row">
+      <aside class="menu card sidebar">
+        <h3>Admin</h3>
+        <nav style="margin-top:12px">
+          <a href="#users" class="btn small">Manage Users</a><br/><br/>
+          <a href="#meals" class="btn small">Manage Meals</a><br/><br/>
+          <a href="#deposits" class="btn small">Deposits</a><br/><br/>
+          <a href="#settings" class="btn small">Settings</a><br/>
+        </nav>
+      </aside>
+      <main class="main">
+        <section id="users" class="card">
+          <h2>Users</h2>
+          <div class="form-row">
+            <input id="u_name" placeholder="Full name" class="input">
+            <input id="u_email" placeholder="Email" class="input">
+            <select id="u_role" class="input"><option value="border">Border</option><option value="manager">Manager</option></select>
+            <button id="addUserBtn" class="btn">Add</button>
+          </div>
+          <table class="table" id="usersTable"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Actions</th></tr></thead><tbody></tbody></table>
+        </section>
+
+        <section id="meals" class="card" style="margin-top:12px">
+          <h2>Meals</h2>
+          <div class="form-row">
+            <input id="meal_date" type="date" class="input">
+            <select id="meal_user" class="input"></select>
+            <input id="meal_b" placeholder="Breakfast" class="input" value="0">
+            <input id="meal_l" placeholder="Lunch" class="input" value="0">
+            <input id="meal_d" placeholder="Dinner" class="input" value="0">
+            <button id="saveMealBtn" class="btn">Save</button>
+          </div>
+          <div id="mealsList"></div>
+        </section>
+
+        <section id="deposits" class="card" style="margin-top:12px">
+          <h2>Deposits</h2>
+          <div class="form-row">
+            <select id="dep_user" class="input"></select>
+            <input id="dep_amount" placeholder="Amount" class="input" type="number">
+            <input id="dep_note" placeholder="Note" class="input">
+            <button id="addDepBtn" class="btn">Add Deposit</button>
+          </div>
+          <div id="depositsList"></div>
+        </section>
+
+        <section id="settings" class="card" style="margin-top:12px">
+          <h2>Settings</h2>
+          <div class="form-row">
+            <label>Meal Rate (per meal)</label><input id="mealRate" class="input" type="number" step="0.01">
+            <button id="saveSettings" class="btn">Save</button>
+          </div>
+          <div id="reportArea" style="margin-top:10px"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "mess-management-fullstack",
+  "version": "1.0.0",
+  "description": "Mess Management fullstack demo (Vercel serverless + MongoDB Atlas)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^4.10.0",
+    "micro": "^9.3.4"
+  }
+}
